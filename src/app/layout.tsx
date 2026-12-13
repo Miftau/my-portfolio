@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description:
     "Portfolio of Yusuf Muftaudeen (Dev. Progress) — Results-driven AI Engineer, Full-Stack Developer, and CTO with 6+ years building intelligent SaaS platforms, ML pipelines, LLM integrations, mobile apps, and cloud systems.",
   icons: {
-    icon: "/images/LOGO.png",
+    icon: "/images/logo.webp",
   },
   openGraph: {
     title:
