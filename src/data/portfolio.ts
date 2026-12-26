@@ -104,9 +104,9 @@ export const PROFILE = {
       url: "https://www.linkedin.com/in/yusuf-muftaudeen-7b967321b",
     },
   ],
-  headline: "I build the software clinics, schools and growing businesses run on.",
+  headline: "Software that clinics, schools and growing businesses run on.",
   intro:
-    "I'm Yusuf, an AI engineer and full-stack developer. Bring me an idea or a process that has outgrown its spreadsheets, and I'll help you turn it into a secure, working product, from the first conversation through launch and beyond.",
+    "I'm Yusuf, an AI engineer and full-stack developer. Bring me an idea, or a process that has outgrown its spreadsheets, and I'll turn it into a secure, working product.",
   aboutParagraphs: [
     "For more than six years I've built web platforms, mobile apps and AI systems for organisations in Nigeria, Qatar and the UK. Today I lead technology at MODINS, where we build clinical and school management systems, and I teach the next generation of security professionals at TECHEND STEM.",
     "That mix matters to your project. You get someone who can plan the architecture, write the code, think like an attacker and explain it all in plain language. My background in both Computer Science and Microbiology also means health and science products are familiar ground.",
@@ -495,7 +495,6 @@ export const PROJECTS: ProjectItem[] = [
     ctaLabel: "Explore Platform",
     image: "/images/projects/modinsclinic.jpg",
     imageAlt: "MODINSClinic Hospital & Clinical Operations SaaS preview",
-    featured: true,
     summary:
       "One cloud workspace for clinics and hospitals, so medical teams spend less time on paperwork and more with patients.",
     description:
@@ -578,6 +577,7 @@ export const PROJECTS: ProjectItem[] = [
     ctaLabel: "View on Google Play",
     image: "/images/projects/safenaija.jpg",
     imageAlt: "SafeNaija Personal Safety Android Mobile App preview",
+    featured: true,
     summary:
       "A personal safety app, live on Google Play, that sends danger alerts and shares live location when seconds matter.",
     description:

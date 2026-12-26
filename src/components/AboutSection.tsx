@@ -36,6 +36,15 @@ const SERVICE_ICONS = {
   cloud: CloudCog,
 };
 
+// Close-up product screens for the hero, back to front.
+const HERO_SCREENS = [
+  { id: "microbelab", image: "/images/projects/microbelab-screen.jpg" },
+  { id: "modinsclinic", image: "/images/projects/modinsclinic-screen.jpg" },
+].flatMap(({ id, image }) => {
+  const project = PROJECTS.find((item) => item.id === id);
+  return project ? [{ project, image }] : [];
+});
+
 const FEATURED_PROJECTS = PROJECTS.filter((project) => project.featured);
 
 interface AboutSectionProps {
@@ -51,16 +60,34 @@ export default function AboutSection({
     <article hidden={!active}>
       <header className="hero">
         <h2>{PROFILE.headline}</h2>
-        <p>{PROFILE.intro}</p>
 
-        <div className="button-row">
-          <a href="#contact" className="button button-primary">
-            Start a project
-            <ArrowRight size={17} aria-hidden="true" />
-          </a>
-          <a href="#portfolio" className="button">
-            See my work
-          </a>
+        <div className="hero-main">
+          <div>
+            <p>{PROFILE.intro}</p>
+            <div className="button-row">
+              <a href="#contact" className="button button-primary">
+                Start a project
+                <ArrowRight size={17} aria-hidden="true" />
+              </a>
+              <a href="#portfolio" className="button">
+                See my work
+              </a>
+            </div>
+          </div>
+
+          <div className="hero-screens">
+            {HERO_SCREENS.map(({ project, image }) => (
+              <button
+                type="button"
+                key={project.id}
+                aria-haspopup="dialog"
+                aria-label={`View ${project.title} details`}
+                onClick={() => onOpenProject(project)}
+              >
+                <img src={image} alt="" />
+              </button>
+            ))}
+          </div>
         </div>
 
         <dl className="facts">
