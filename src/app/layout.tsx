@@ -10,6 +10,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  // Shared-link previews need absolute image URLs, built from this address.
+  metadataBase: new URL("https://devprogress.vercel.app"),
   title:
     "Yusuf Muftaudeen (Dev. Progress) — AI Engineer & Full-Stack Developer",
   description:
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     description:
       "Secure web platforms, mobile apps and practical AI for clinics, schools and growing businesses.",
     type: "website",
+    url: "/",
+    siteName: "Dev. Progress",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 
