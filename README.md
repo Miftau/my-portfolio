@@ -30,6 +30,6 @@ npm run start
 ## Project Structure
 
 - `src/app/` — Next.js App Router layout, global stylesheet, and home route
-- `src/components/` — Modular UI components (`Sidebar`, `Navbar`, `AboutSection`, `ResumeSection`, `PortfolioSection`, `ContactSection`)
+- `src/components/` — Modular UI components (`Sidebar`, `Navbar`, `AboutSection`, `ResumeSection`, `PortfolioSection`, `ContactSection`, `ProjectCard`, `ProjectModal`)
 - `src/data/portfolio.ts` — Structured portfolio data, projects, skills, testimonials, and experience
 - `public/images/` — Static images and project showcase previews

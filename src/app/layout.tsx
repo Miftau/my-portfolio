@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 
@@ -13,17 +13,19 @@ export const metadata: Metadata = {
   title:
     "Yusuf Muftaudeen (Dev. Progress) — AI Engineer & Full-Stack Developer",
   description:
-    "Portfolio of Yusuf Muftaudeen (Dev. Progress) — Results-driven AI Engineer, Full-Stack Developer, and CTO with 6+ years building intelligent SaaS platforms, ML pipelines, LLM integrations, mobile apps, and cloud systems.",
-  icons: {
-    icon: "/images/logo.png",
-  },
+    "Yusuf Muftaudeen builds secure web platforms, mobile apps and practical AI for clinics, schools and growing businesses. See live projects and start yours.",
   openGraph: {
     title:
       "Yusuf Muftaudeen (Dev. Progress) — AI Engineer & Full-Stack Developer",
     description:
-      "AI Engineer, Full-Stack Developer, and CTO with 6+ years architecting scalable AI, SaaS, mobile, and cloud platforms.",
+      "Secure web platforms, mobile apps and practical AI for clinics, schools and growing businesses.",
     type: "website",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#080c16",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
